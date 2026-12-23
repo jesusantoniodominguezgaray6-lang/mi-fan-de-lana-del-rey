@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#251d26">
+  <title>Una dedicatoria para ti mi ashly</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --cream: #fff0dc;
+      --muted: #e0c8bb;
+      --rose: #f1a09a;
+      --night: #251d26;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100svh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      overflow-x: hidden;
+      padding: 28px 18px;
+      color: var(--cream);
+      background:
+        radial-gradient(ellipse at 50% 27%, rgb(255 190 149 / 45%) 0, transparent 25%),
+        linear-gradient(180deg, #778c9a 0%, #b78084 39%, #e6a27f 63%, #493343 100%);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    body::before {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");
+      content: "";
+      opacity: .14;
+      pointer-events: none;
+    }
+
+    body::after {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      z-index: -1;
+      height: 21vh;
+      background: linear-gradient(180deg, transparent, rgb(35 26 36 / 58%));
+      content: "";
+      pointer-events: none;
+    }
+
+    .card {
+      position: relative;
+      width: min(100%, 580px);
+      padding: clamp(34px, 8vw, 64px) clamp(24px, 8vw, 62px);
+      overflow: hidden;
+      border: 1px solid rgb(246 234 217 / 24%);
+      border-radius: 3px;
+      background: linear-gradient(150deg, rgb(39 31 42 / 88%), rgb(40 32 42 / 78%));
+      box-shadow: 0 30px 100px rgb(10 8 13 / 38%), inset 0 0 50px rgb(255 255 255 / 3%);
+      text-align: center;
+      animation: arrive 1.2s ease both;
+    }
+
+    .card::before, .card::after {
+      position: absolute;
+      width: 115px;
+      height: 115px;
+      border: 1px solid rgb(232 161 161 / 22%);
+      border-radius: 50%;
+      content: "";
+      pointer-events: none;
+    }
+
+    .card::before { top: -78px; left: -65px; }
+    .card::after { right: -70px; bottom: -82px; }
+
+    .eyebrow {
+      margin: 0 0 22px;
+      color: var(--rose);
+      font: 600 .68rem/1.4 Arial, sans-serif;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+    }
+
+    .moon {
+      width: 76px;
+      height: 76px;
+      margin: 0 auto 24px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #ffe0a8, #ef9c86);
+      box-shadow: 0 0 26px rgb(255 206 158 / 60%), 0 0 90px rgb(232 161 161 / 38%);
+      position: relative;
+    }
+
+    .moon::after {
+      position: absolute;
+      right: -31px;
+      bottom: -17px;
+      width: 120px;
+      height: 36px;
+      border-top: 1px solid rgb(255 224 168 / 65%);
+      border-radius: 50%;
+      content: "";
+      transform: rotate(-13deg);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.6rem, 10vw, 4.8rem);
+      font-weight: 400;
+      line-height: .98;
+      letter-spacing: -.045em;
+    }
+
+    h1 span {
+      display: block;
+      margin-top: 9px;
+      color: var(--rose);
+      font-style: italic;
+    }
+
+    .intro {
+      max-width: 365px;
+      margin: 26px auto 30px;
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.7;
+    }
+
+    .albums {
+      margin: -12px 0 25px;
+      color: #f1c4b5;
+      font: .61rem/1.7 Arial, sans-serif;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+    }
+
+    .music {
+      margin: 0 auto 30px;
+      color: var(--muted);
+      font: .78rem/1.5 Arial, sans-serif;
+    }
+
+    .music p { margin: 0 0 12px; }
+    .music audio { width: 100%; height: 40px; }
+
+    .signoff {
+      margin: 28px 0 0;
+      color: var(--rose);
+      font-size: 1.15rem;
+      font-style: italic;
+      line-height: 1.45;
+    }
+
+    .footnote {
+      margin: 22px 0 0;
+      color: rgb(199 182 170 / 70%);
+      font: .65rem/1.5 Arial, sans-serif;
+      letter-spacing: .08em;
+    }
+
+    @keyframes arrive {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 420px) {
+      .intro { font-size: .98rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">Una dedicatoria para ti</p>
+    <div class="moon" aria-hidden="true"></div>
+    <h1>Esto es <span>para ti.</span></h1>
+    <p class="intro">Hay personas que hacen que los días comunes parezcan escenas de una película: un atardecer dorado, la brisa del verano y una canción que quisieras guardar para siempre. Tú eres una de esas persona unica e inigualable. Gracias por estar y por hacer más bonito mi pequeño universo mi querido amor.</p>
+    <p class="albums">Un guiño a Lana Del Rey: <i>Born to Die</i> · <i>Ultraviolence</i> · <i>Norman F***ing Rockwell!</i></p>
+
+    <div class="music">
+      <p>♫ Una canción para acompañar esta dedicatoria</p>
+      <audio controls src="tiktok_sofiwong_01_7621276750374374663_audio_original.mp3">Tu navegador no puede reproducir este audio.</audio>
+    </div>
+
+    <p class="signoff">Con mucho cariño, para alguien muy especial ♥</p>
+    <p class="footnote">La música se reproduce desde tu dispositivo y no se sube a ningún sitio.</p>
+  </main>
+
+</body>
+</html>
